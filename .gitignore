@@ -1,22 +1,28 @@
-
-# Python
-venv/
-__pycache__/
-*.pyc
-.pytest_cache/
-
-# Node
-node_modules/
-dist/
-
-# Environment variables
+# Environment variables and secrets
 .env
 .env.*
 !.env.example
+**/.env
+**/.env.*
+!**/.env.example
 
-# IDE
+# Python virtual environments
+venv/
+.venv/
+**/venv/
+**/.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Node modules
+node_modules/
+
+# Build files
+dist/
+build/
+
+# IDE files
 .vscode/
-
-# Operating system
-.DS_Store
-Thumbs.db
